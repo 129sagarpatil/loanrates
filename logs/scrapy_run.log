@@ -8441,3 +8441,18 @@ ModuleNotFoundError: No module named 'pandas'
 2026-12-14 22:49:55,333 - INFO - One or more transformation steps failed.
 2026-12-14 22:49:55,333 - INFO - Job ended at: 2026-12-14 22:49:55
 2026-12-14 22:49:55,333 - INFO - ==================================================
+2026-12-16 01:17:51,414 - INFO - Job started at: 2026-12-16 01:17:51
+2026-12-16 01:17:51,414 - INFO - ===  Starting Full Scrapy → CSV → XLSX Job ===
+2026-12-16 01:17:51,414 - INFO - Running: Scrapy Spider in /home/runner/work/loanrates/loanrates
+2026-12-16 01:17:54,284 - INFO - Scrapy Spider completed successfully.
+2026-12-16 01:17:54,284 - INFO - Running: JSON to CSV in /home/runner/work/loanrates/loanrates
+2026-12-16 01:17:54,306 - INFO - JSON to CSV completed successfully.
+2026-12-16 01:17:54,306 - INFO - Running: JSON to XLSX in /home/runner/work/loanrates/loanrates
+2026-12-16 01:17:54,326 - ERROR - JSON to XLSX failed.
+2026-12-16 01:17:54,326 - ERROR - Traceback (most recent call last):
+  File "/home/runner/work/loanrates/loanrates/json_to_xlsx.py", line 3, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+2026-12-16 01:17:54,326 - INFO - One or more transformation steps failed.
+2026-12-16 01:17:54,326 - INFO - Job ended at: 2026-12-16 01:17:54
+2026-12-16 01:17:54,326 - INFO - ==================================================
